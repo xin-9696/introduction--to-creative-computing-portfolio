@@ -1114,7 +1114,7 @@
     window.addEventListener("resize", resizeCanvas);
 
     // Create particles when the mouse moves.
-    // 鼠标移动时生成粒子。
+
 
     if (!reduceMotion) {
       window.addEventListener("pointermove", function(event) {
@@ -1135,7 +1135,7 @@
         }
 
         // Limit the number of particles.
-        // 限制粒子数量，避免影响网页性能。
+    
 
         if (particles.length > 180) {
           particles.splice(0, particles.length - 180);
@@ -1144,7 +1144,6 @@
     }
 
     // Update and draw the particles.
-    // 更新并绘制粒子。
 
     function animateParticles() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -1176,3 +1175,89 @@
 
 </body>
 </html>
+
+
+<!-- Week 9 -->
+<section class="week" id="week9">
+
+  <h2 class="week-title">Week 9</h2>
+  <p class="week-description">Feedback and Emergence</p>
+
+  <div class="card">
+    <h3>Programming Exercises</h3>
+
+    <div class="exercise">
+      <h4>Flocking - Boids Algorithm</h4>
+
+      <p>
+        This sketch explores how simple rules can create
+        complex group behaviour. I experimented with the
+        three main rules of the Boids algorithm:
+        separation, alignment and cohesion.
+      </p>
+
+      <p>
+        I changed the weight of each force to 0.09
+        and added comments to help me understand
+        how the code works.
+      </p>
+
+      <a href="https://editor.p5js.org/zsmzsm9696/sketches/8Nvzpugym"
+         target="_blank">
+        View my Flocking sketch ↗
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Reflection</h3>
+
+    <p>
+      This week, I learned about feedback and emergence.
+      I found it interesting that complex behaviour can
+      be created through a few simple rules. In the
+      Flocking example, each bird follows three basic
+      rules, but together they can create complex
+      group movements.
+    </p>
+
+    <p>
+      I also developed my understanding of object-oriented
+      programming. By reading the code and adding comments,
+      I became more familiar with classes, objects and
+      how different functions work together.
+    </p>
+
+    <p>
+      Changing the variables helped me explore the
+      relationship between code and visual behaviour.
+      I want to continue experimenting with these rules
+      and understand how simple systems can create
+      unexpected results in creative computing.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>AI Disclaimer</h3>
+
+    <p>
+      I used ChatGPT to help me understand the Boids
+      algorithm, check and improve my code comments,
+      and organise my portfolio documentation.
+      The original Flocking code was adapted from
+      the official p5.js example.
+    </p>
+
+    <p>
+      Original reference:
+      <a href="https://p5js.org/examples/classes-and-objects-flocking/"
+         target="_blank">
+        p5.js - Flocking
+      </a>
+    </p>
+  </div>
+
+</section>
+<!-- End of Week 9 -->
+
+
