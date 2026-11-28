@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -110,7 +111,7 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 12px;
-      max-width: 800px;
+      max-width: 900px;
       margin-top: 35px;
     }
 
@@ -328,6 +329,7 @@
       <a href="#week6">Week 6</a>
       <a href="#week7">Week 7</a>
       <a href="#week8">Week 8</a>
+      <a href="#week9">Week 9</a>
     </nav>
   </header>
 
@@ -1083,6 +1085,93 @@
       </div>
     </section>
 
+    <!-- WEEK 9 -->
+
+    <section class="week" id="week9">
+
+      <h2 class="week-title">Week 9</h2>
+      <p class="week-description">
+        Feedback and Emergence
+      </p>
+
+      <div class="card">
+        <h2>Programming Exercises</h2>
+
+        <div class="exercise">
+          <h3>Flocking - Boids Algorithm</h3>
+
+          <p>
+            This sketch explores how simple rules can create
+            complex group behaviour. I experimented with the
+            three main rules of the Boids algorithm:
+            separation, alignment and cohesion.
+          </p>
+
+          <p>
+            I changed the weight of each force to 0.09
+            and added comments to help me understand
+            how the code works.
+          </p>
+
+          <a href="https://editor.p5js.org/zsmzsm9696/sketches/8Nvzpugym"
+             target="_blank" rel="noopener noreferrer">
+            View my Flocking sketch ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Reflection</h2>
+
+        <p>
+          This week, I learned a different way of using code.
+          Instead of directly using code to create visuals or
+          interactions, I learned how to set rules and let the
+          computer continuously calculate and generate results.
+          I feel that the focus is more on the computational
+          process rather than directly controlling the final
+          outcome.
+        </p>
+
+        <p>
+          This helped me discover more possibilities in creative
+          computing. I think this method could be used in many
+          artistic projects based on rules and computational
+          processes. I would like to explore how simple rules
+          can generate complex and unexpected artistic outcomes
+          in my future work.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>AI Disclaimer</h2>
+
+        <p>
+          I used ChatGPT to help me understand the Boids
+          algorithm, check my code and complete the missing
+          comments. I also used AI to help translate my own
+          reflection into English and organise the HTML code
+          for my portfolio.
+        </p>
+
+        <p>
+          The original Flocking code was adapted from the
+          official p5.js example.
+        </p>
+
+        <p>
+          Original reference:
+          <a href="https://p5js.org/examples/classes-and-objects-flocking/"
+             target="_blank" rel="noopener noreferrer">
+            p5.js - Flocking
+          </a>
+        </p>
+      </div>
+
+    </section>
+
+    <!-- END OF WEEK 9 -->
+
   </main>
 
   <footer>
@@ -1115,7 +1204,6 @@
 
     // Create particles when the mouse moves.
 
-
     if (!reduceMotion) {
       window.addEventListener("pointermove", function(event) {
         if (event.pointerType === "touch") return;
@@ -1135,7 +1223,6 @@
         }
 
         // Limit the number of particles.
-    
 
         if (particles.length > 180) {
           particles.splice(0, particles.length - 180);
@@ -1175,88 +1262,3 @@
 
 </body>
 </html>
-
-
-
-<!-- Week 9 -->
-<section class="week" id="week9">
-
-  <h2 class="week-title">Week 9</h2>
-  <p class="week-description">Feedback and Emergence</p>
-
-  <div class="card">
-    <h3>Programming Exercises</h3>
-
-    <div class="exercise">
-      <h4>Flocking - Boids Algorithm</h4>
-
-      <p>
-        This sketch explores how simple rules can create
-        complex group behaviour. I experimented with the
-        three main rules of the Boids algorithm:
-        separation, alignment and cohesion.
-      </p>
-
-      <p>
-        I changed the weight of each force to 0.09
-        and added comments to help me understand
-        how the code works.
-      </p>
-
-      <a href="https://editor.p5js.org/zsmzsm9696/sketches/8Nvzpugym"
-         target="_blank">
-        View my Flocking sketch ↗
-      </a>
-    </div>
-  </div>
-
-  <div class="card">
-    <h3>Reflection</h3>
-
-    <p>
-      This week, I learned a different way of using code.
-      Instead of directly using code to create visuals or
-      interactions, I learned how to set rules and let the
-      computer continuously calculate and generate results.
-      I feel that the focus is more on the computational
-      process rather than directly controlling the final
-      outcome.
-    </p>
-
-    <p>
-      This helped me discover more possibilities in creative
-      computing. I think this method could be used in many
-      artistic projects based on rules and computational
-      processes. I would like to explore how simple rules
-      can generate complex and unexpected artistic outcomes
-      in my future work.
-    </p>
-  </div>
-
-  <div class="card">
-    <h3>AI Disclaimer</h3>
-
-    <p>
-      I used ChatGPT to help me understand the Boids
-      algorithm, check my code and complete the missing
-      comments. I also used AI to help translate my own
-      reflection into English and organise the HTML code
-      for my portfolio.
-    </p>
-
-    <p>
-      The original Flocking code was adapted from the
-      official p5.js example.
-    </p>
-
-    <p>
-      Original reference:
-      <a href="https://p5js.org/examples/classes-and-objects-flocking/"
-         target="_blank">
-        p5.js - Flocking
-      </a>
-    </p>
-  </div>
-
-</section>
-<!-- End of Week 9 -->
